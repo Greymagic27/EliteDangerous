@@ -813,3 +813,17 @@ Dryaea Aob AR-Y a99-1
 Dryaea Aob US-F c25-206
 Dryaea Aob EG-Y g755
 Dryaea Aob US-F c25-313
+Dryaea Aob WQ-D d12-642
+Dryaea Aob KF-N b49-16
+Dryaea Aob KF-N b49-74
+Dryaea Aob KF-N b49-63
+Dryaea Aob KF-N b49-166
+Dryaea Aob KF-N b49-95
+Dryaea Aob KF-N b49-99
+Dryaea Aob WQ-D d12-1355
+Dryaea Aob KF-N b49-54
+Dryaea Aob SK-F d11-404
+Dryaea Aob MG-J c23-375
+Dryaea Aob SK-F d11-217
+Dryaea Aob LG-J c23-811
+Dryaea Aob LG-J c23-215
