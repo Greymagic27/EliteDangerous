@@ -354,6 +354,7 @@ Dryaa Flyi LX-J d9-3869
 Dryaa Flyi SO-G d11-5518
 Dryaa Flyi YP-O e6-5596
 Leamuae CM-K d9-299
+Dryaa Pri WJ-Z e897
 Athaip QJ-X d2-1250
 Athaip TP-B b47-13
 Athaip AY-F d12-7985
@@ -828,3 +829,26 @@ Dryaea Aob SK-F d11-217
 Dryaea Aob LG-J c23-811
 Dryaea Aob LG-J c23-215
 Dryaea Aob LG-J c23-485
+Dryaea Aob LG-J c23-932
+Dryaea Aob LG-J c23-598
+Dryaea Aob RK-F d11-187
+Dryaea Aob RK-F d11-2560
+Dryaea Aob RK-F d11-724
+Dryaea Aob LG-J c23-590
+Dryaea Aob LG-J c23-591
+Dryaea Aob LG-J c23-592
+Dryaea Aob LG-J c23-593
+Dryaea Aob LG-J c23-594
+Dryaea Aob LG-J c23-595
+Dryaea Aob LG-J c23-596
+Dryaea Aob LG-J c23-597
+Dryaea Aob LG-J c23-599
+Dryaea Aob LG-J c23-600
+Dryaea Aob LG-J c23-601
+Dryaea Aob LG-J c23-602
+Dryaea Aob LG-J c23-603
+Dryaea Aob LG-J c23-604
+Dryaea Aob LG-J c23-605
+Dryaea Aob RK-F d11-2015
+Whanoa LM-L d8-1824
+Whanoa LM-L d8-674
